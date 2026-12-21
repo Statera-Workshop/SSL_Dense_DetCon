@@ -1,0 +1,17 @@
+{
+ "name": "ssl_detcon",
+ "group": "SSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "seg-probe val mIoU (19 classes)",
+ "value": 0.2254,
+ "chance": 0.1503,
+ "first10_loss": 0.3282,
+ "last10_loss": 0.09439,
+ "gpu_h": 0.113,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 14:21",
+ "notes": "DetCon-B (Henaff et al. 2021): BYOL on mask-pooled features; masks = per-frame k-means regions (paper: Felzenszwalb / MCG), up to 8 masks present in both views; pre-training 4000 steps x 32; probe 1500 steps, 5027 train / 2981 val frames; seed 777"
+}
